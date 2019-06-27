@@ -4,6 +4,15 @@
 * Name: HelloWorld
 * Board: WizIO Simulator
 * Framework: Arduino
+
+**Project INI file**
+```ini
+[env:emulator]
+platform = wizio
+board = emulator
+framework = arduino
+```
+**Source**
 ```c
 #include <Arduino.h>
 
