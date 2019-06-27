@@ -8,7 +8,7 @@ By default **Serial** is declared without COM Port name and is used for debug co
 If you want to use Serial as COM Port: 
 
 ```c
-    Serial.setName("\\\\.\\COM1"); 
+    Serial.setName("\\\\.\\COM1"); // full path
     Serial.begin(...);
 ```
 
@@ -19,4 +19,4 @@ or declare own:
 HardwareSerial Serial1("\\\\.\\COM1");
 ```
 
-If name is NULL -> console
+If name is **NULL** -> console
