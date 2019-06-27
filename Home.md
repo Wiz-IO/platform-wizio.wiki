@@ -25,17 +25,17 @@ void loop() {
   delay(1000);
 }
 ```
-click **[BUILD]** or **[UPLOAD]** to **RUN** application
+click **[ BUILD ]** or **[ UPLOAD ]** to **RUN** application
 
 
 ## Serial
-By default **Serial** is declared without COM Port name and is used for debug console (simple **printf**).
+By default **Serial** is declared without COM Port name and is used for debug console ( simple **printf** )
 
 If you want to use Serial as COM Port: 
 
 ```c
     Serial.setName("\\\\.\\COM1"); // full path
-    Serial.begin(...);
+    Serial.begin(115200);
 ```
 
 or declare own:
