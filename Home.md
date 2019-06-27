@@ -25,6 +25,8 @@ void loop() {
   delay(1000);
 }
 ```
+click BUILD or **UPLOAD **to **RUN** application
+
 
 ## Serial
 By default **Serial** is declared without COM Port name and is used for debug console (simple **printf**).
