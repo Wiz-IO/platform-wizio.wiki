@@ -3,11 +3,15 @@
 ## Create New Project
 
 ## Serial
-By default Serial is declared without COM Port name - used for debug console
+By default Serial is declared without COM Port name - used for debug console.
+
 If you want to use Serial as COM Port: 
+
 `  Serial.setName("\\\\.\\COM1"); `
 `  Serial.begin(...);`
 
 or declare own:
+
 `HardwareSerial Serial1("\\\\.\\COM1");`
+
 If name is NULL - console
