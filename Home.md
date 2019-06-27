@@ -12,6 +12,9 @@
 platform = wizio
 board = emulator
 framework = arduino
+
+;add other keys if you need
+;build_flags = -D MQTT_MAX_PACKET_SIZE=1024 -D MQTT_KEEPALIVE=60
 ```
 **Source**
 ```c
