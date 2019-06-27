@@ -2,9 +2,9 @@
 
 ## Create New Project
 * PlatformIO Home - New Project
-* * Name: HelloWorld
-* * Board: WizIO Simulator (search wizio)
-* * Framework: Arduino
+* * Name: _HelloWorld_
+* * Board: _WizIO Simulator (search wizio)_
+* * Framework: _Arduino_
 
 **Project INI file**
 ```ini
