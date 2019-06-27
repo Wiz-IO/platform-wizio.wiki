@@ -6,7 +6,7 @@
 * * Board: _WizIO Simulator (search wizio)_
 * * Framework: _Arduino_
 
-**Project INI file**
+**View project INI file**
 ```ini
 [env:emulator]
 platform = wizio
