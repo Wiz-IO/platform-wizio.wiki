@@ -25,7 +25,7 @@ void loop() {
   delay(1000);
 }
 ```
-click BUILD or **UPLOAD **to **RUN** application
+click **[BUILD]** or **[UPLOAD]** to **RUN** application
 
 
 ## Serial
