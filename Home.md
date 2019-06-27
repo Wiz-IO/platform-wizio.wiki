@@ -1,8 +1,9 @@
 # Welcome to the platform-wizio wiki!
 
 ## Create New Project
+* PlatformIO Home - New Project
 * Name: HelloWorld
-* Board: WizIO Simulator
+* Board: WizIO Simulator (search wizio)
 * Framework: Arduino
 
 **Project INI file**
