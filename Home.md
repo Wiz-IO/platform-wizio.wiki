@@ -1,8 +1,8 @@
-Welcome to the platform-wizio wiki!
+# Welcome to the platform-wizio wiki!
 
-##Create New Project
+## Create New Project
 
-##Serial
+## Serial
 By default Serial is declared without COM Port name - used for debug console
 If you want to use Serial as COM Port: 
 `  Serial.setName("\\\\.\\COM1"); `
