@@ -1,6 +1,21 @@
 # Welcome to the platform-wizio wiki!
 
 ## Create New Project
+* Name: HelloWorld
+* Board: WizIO Simulator
+* Framework: Arduino
+```c
+#include <Arduino.h>
+
+void setup() {
+  Serial.begin(); // as console not need baudrate
+  Serial.println("Hello World");
+}
+
+void loop() {
+  delay(1000);
+}
+```
 
 ## Serial
 By default **Serial** is declared without COM Port name and is used for debug console (simple **printf**).
