@@ -30,7 +30,7 @@ void loop() {
 }
 ```
 click **[ BUILD ]** or **[ UPLOAD ]** to **RUN** application
-
+![Project](https://raw.githubusercontent.com/Wiz-IO/LIB/master/images//wizio-hello-world.jpg) 
 
 ## Serial
 By default **Serial** is declared without COM Port name and is used for debug console ( simple **printf** )
