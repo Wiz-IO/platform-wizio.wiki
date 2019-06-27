@@ -3,7 +3,7 @@
 ## Create New Project
 
 ## Serial
-By default Serial is declared without COM Port name - used for debug console (simple **printf**).
+By default **Serial** is declared without COM Port name and is used for debug console (simple **printf**).
 
 If you want to use Serial as COM Port: 
 
@@ -15,6 +15,7 @@ If you want to use Serial as COM Port:
 or declare own:
 
 ```c
+#include <HardwareSerial.h>
 HardwareSerial Serial1("\\\\.\\COM1");
 ```
 
