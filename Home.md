@@ -50,3 +50,6 @@ or declare own:
 HardwareSerial Serial1("\\\\.\\COM1");
 ```
 If name is **NULL** -> console
+
+## Library ClientSecure (SSL/TLS)
+is not ready at 100% - not work with client-certificate, client-private-key
