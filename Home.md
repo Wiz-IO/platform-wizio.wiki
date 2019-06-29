@@ -53,3 +53,5 @@ If name is **NULL** -> console
 
 ## Library ClientSecure (SSL/TLS)
 is not ready at 100%
+
+## [EXAMPLES](https://github.com/Wiz-IO/platform-wizio/tree/master/examples)
