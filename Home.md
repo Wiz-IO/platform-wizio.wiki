@@ -29,12 +29,13 @@ framework = arduino
 #include <Arduino.h>
 
 void setup() {
-  Serial.begin(); // as console not need baudrate
+  // Serial.begin(115200); // as console not need baudrate, not need for console
   Serial.println("Hello World");
 }
 
 void loop() {
   delay(1000);
+  Serial.println("Loop");
 }
 ```
 click **[ BUILD ]** or **[ UPLOAD ]** to **RUN** application
