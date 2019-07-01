@@ -3,7 +3,7 @@
 ## Create New Project
 * PlatformIO Home - New Project
 * * Name: _HelloWorld_
-* * Board: _WizIO Simulator (search wizio)_
+* * Board: _WizIO Simulator (search **wizio**, separate Windows / Linux )_
 * * Framework: _Arduino_
 
 **View project INI file**
