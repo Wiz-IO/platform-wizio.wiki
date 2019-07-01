@@ -8,10 +8,12 @@
 
 **View project INI file**
 ```ini
-[env:emulator]
+[env:emu-windows]
 platform = wizio
-board = emulator
+board = windows
 framework = arduino
+
+;board_build.visual = 0 ; ( only console, empty default )
 
 ;add other keys if you need
 ;build_flags = -D MQTT_MAX_PACKET_SIZE=1024 -D MQTT_KEEPALIVE=60
