@@ -16,6 +16,12 @@ framework = arduino
 ;add other keys if you need
 ;build_flags = -D MQTT_MAX_PACKET_SIZE=1024 -D MQTT_KEEPALIVE=60
 ```
+**Windows experimental visual mode:**
+* board_build.visual = 0 ; ( only console, empty default )
+* board_build.visual = 1 ; ( only visual )
+* board_build.visual = 2 ; ( console and visual )
+
+
 **Source**
 ```c
 #include <Arduino.h>
