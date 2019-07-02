@@ -10,6 +10,23 @@
 platform = wizio
 board = gcc
 framework = gcc
-
 ;build_flags = -D SOME_VAL=1024
 ```
+
+**Source**
+```c
+#include <stdio.h>
+
+int main()
+{
+    printf("GCC Hello World\n");
+    while (1)
+    {
+        printf("Loop ");
+        Sleep(5000);
+    }
+    return 0;
+}
+
+```
+click **[ BUILD ]** or **[ UPLOAD ]** to **RUN** application
