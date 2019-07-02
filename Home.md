@@ -47,6 +47,8 @@ By default **Serial** is declared without COM Port name and is used for debug co
 
 If you want to use **Serial** as COM Port: 
 
+For Linux HardwareSerial is not ready...
+
 ```c
 Serial.setName("\\\\.\\COM1"); // full path
 Serial.begin(115200);
