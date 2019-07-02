@@ -13,7 +13,7 @@ platform = wizio
 board = windows
 framework = arduino
 
-;board_build.visual = 0 ; ( only console, empty default )
+;board_build.visual = 0 ; ( only console, empty by default )
 
 ;add other keys if you need
 ;build_flags = -D MQTT_MAX_PACKET_SIZE=1024 -D MQTT_KEEPALIVE=60
