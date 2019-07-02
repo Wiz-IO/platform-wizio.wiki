@@ -16,6 +16,7 @@ framework = gcc
 **Source**
 ```c
 #include <stdio.h>
+#include <windows.h> // for Sleep()
 
 int main()
 {
